@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrueTint</title>
+  <style>
+    :root {
+      --bg: #0d1120;
+      --bg2: #171d34;
+      --text: #f6f7fb;
+      --muted: #b7bfd9;
+      --line: rgba(255,255,255,0.12);
+      --accent1: #ff5a52;
+      --accent2: #53c87a;
+      --accent3: #9f69ec;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(83,200,122,0.18), transparent 28%),
+        radial-gradient(circle at top right, rgba(159,105,236,0.18), transparent 26%),
+        linear-gradient(180deg, var(--bg2), var(--bg));
+    }
+    .wrap {
+      width: min(1120px, calc(100vw - 40px));
+      margin: 0 auto;
+    }
+    .hero {
+      padding: 72px 0 40px;
+    }
+    .eyebrow {
+      color: #ffd15b;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 13px;
+    }
+    h1 {
+      margin: 12px 0 16px;
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 0.94;
+    }
+    .hero p {
+      max-width: 640px;
+      font-size: 19px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+    .cta {
+      margin-top: 28px;
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .pill {
+      padding: 12px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      text-decoration: none;
+      color: var(--text);
+      background: rgba(255,255,255,0.05);
+      font-weight: 700;
+    }
+    .pill.primary { background: var(--accent2); color: #09120d; border-color: transparent; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin: 32px 0 56px;
+    }
+    .card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 22px;
+      min-height: 170px;
+      backdrop-filter: blur(8px);
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 20px;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .shots {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+      padding-bottom: 70px;
+    }
+    .shots img {
+      width: 100%;
+      display: block;
+      border-radius: 22px;
+      border: 1px solid var(--line);
+      background: #111;
+    }
+    footer {
+      padding: 24px 0 50px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+    }
+    @media (max-width: 920px) {
+      .grid { grid-template-columns: 1fr; }
+      .shots { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="eyebrow">Offline Puzzle Game</div>
+      <h1>TrueTint</h1>
+      <p>TrueTint is a clean, touch-first color logic game where players repaint shared gates so every lane can safely pass. It is fully offline, built for iPhone and iPad, and designed around short, satisfying puzzle sessions.</p>
+      <div class="cta">
+        <a class="pill primary" href="privacy.html">Privacy Policy</a>
+        <a class="pill" href="mailto:hengbozail@163.com">Developer Contact</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>50 Progressive Levels</h2>
+        <p>Each level increases the number of lanes, shared gates, and decision pressure, moving from approachable opening stages to denser puzzle layouts.</p>
+      </article>
+      <article class="card">
+        <h2>Pure Offline Play</h2>
+        <p>No account, no network requirement, and no live service dependencies. Progress, stars, and settings are stored locally on device.</p>
+      </article>
+      <article class="card">
+        <h2>Built for Focus</h2>
+        <p>Minimal UI, quick retries, level select, background music controls, and a readable layout tuned for iOS 13 and later devices.</p>
+      </article>
+    </section>
+
+    <section class="shots">
+      <img src="TrueTint/Resources/IMG_0153.PNG" alt="TrueTint screenshot 1">
+      <img src="TrueTint/Resources/IMG_0154.PNG" alt="TrueTint screenshot 2">
+      <img src="TrueTint/Resources/IMG_0156.PNG" alt="TrueTint screenshot 3">
+      <img src="TrueTint/Resources/IMG_0167.PNG" alt="TrueTint screenshot 4">
+      <img src="TrueTint/Resources/IMG_0168.PNG" alt="TrueTint screenshot 5">
+    </section>
+
+    <footer>
+      <div>Developer: hengbozail@163.com</div>
+      <div>Copyright 2026 Hengbo Zhai. All rights reserved.</div>
+    </footer>
+  </div>
+</body>
+</html>
